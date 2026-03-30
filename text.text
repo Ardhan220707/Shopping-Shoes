@@ -1,0 +1,9 @@
+jadii giniii
+untuk pembayaran user ketika checkout itu belum bisa memlilh metode pembayaran. niatku mau ku tambah minimla 2 metode, yaitu qris, dan cod
+
+untuk pembayaran qris itu ya cukup mudah karena tingall di pilih dan di bayar
+tetapi untuk cod, untuk tau apakakh user ini sudah bayar paket ini atau belum, perlu konfirmasi dari kurir. jadi ketika pesanan di pilih dengan metode pembayaran cod, kurir harus menvertifikasi bahwa user telah membayar paket ini lewat kurir. dan nantinya pada kurir juga akan ada menu baru untuk menyetorkan berapa uang cod yang di dapat. yang intinya ketika fitur ini di tekan, maka kurir seperti menyerahkan uang hasil cod ke admin.
+
+lalu di bagian kelola pesanan di admin, admin bisa melihat metode pembayaran apa yang di pilih oleh user. dan untuk fitur terima uang dari kurir juga harus di tambahkan.
+
+apakah kamu paham dengan instruksi ini???

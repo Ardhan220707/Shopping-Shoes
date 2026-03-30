@@ -1,0 +1,14 @@
+:root { --sidebar-width: 260px; --primary-color: #4e73df; --bg-light: #f8f9fc; }
+body { font-family: 'Poppins', sans-serif; background-color: var(--bg-light); color: #333; overflow-x: hidden; }
+#sidebar { width: var(--sidebar-width); height: 100vh; position: fixed; left: 0; top: 0; background: #224abe; color: white; transition: 0.3s; z-index: 1000; }
+#sidebar .sidebar-header { padding: 30px 25px; border-bottom: 1px solid rgba(255,255,255,.1); }
+#sidebar .nav-link { color: rgba(255,255,255,.7); padding: 12px 25px; border-radius: 0; display: flex; align-items: center; transition: 0.2s; position: relative; }
+#sidebar .nav-link:hover, #sidebar .nav-link.active { color: white; background: rgba(255,255,255,.1); }
+#sidebar .nav-link.active::before { content: ""; position: absolute; left: 0; top: 0; height: 100%; width: 4px; background: white; }
+#sidebar .nav-link i { margin-right: 12px; font-size: 1.1rem; }
+#content { margin-left: var(--sidebar-width); padding: 25px; transition: 0.3s; min-height: 100vh; }
+.top-nav { background: white; padding: 15px 30px; border-radius: 15px; margin-bottom: 25px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center; }
+.card { border: none; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.btn-xs { padding: 0.25rem 0.5rem; font-size: 0.75rem; border-radius: 0.3rem; }
+.form-select, .form-control { border-radius: 8px; }
+@media (max-width: 992px) { #sidebar { left: -260px; } #sidebar.active { left: 0; } #content { margin-left: 0; } }
